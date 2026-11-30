@@ -41,7 +41,7 @@ public class Zoomable : MonoBehaviour, IPointerDownHandler
     {
         if (zoomState == ZoomState.NotZoomed) {
             StartCoroutine(ZoomInCoroutine(zoomInTime));
-            EventBus.Invoke(new ZoomingInEvent());
+            EventBus.Invoke(new ZoomingInEvent(gameObject));
         }
     }
 
@@ -98,7 +98,7 @@ public class Zoomable : MonoBehaviour, IPointerDownHandler
         }
 
         ChangeState(ZoomState.NotZoomed);
-        EventBus.Invoke(new ZoomingOutEvent());
+        EventBus.Invoke(new ZoomingOutEvent(gameObject));
     }
 
     private void ChangeState(ZoomState state)

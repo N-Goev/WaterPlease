@@ -2,5 +2,9 @@ using UnityEngine;
 
 public class ZoomingInEvent : IGameEvent
 {
-    public ZoomingInEvent() {}
+    public GameObject ZoomedInObject;
+
+    public ZoomingInEvent(GameObject zoomedInObject) {
+        ZoomedInObject = zoomedInObject;
+    }
 }

@@ -34,7 +34,7 @@ public class DocumentSpawner : MonoBehaviour
     private void UpdateWaterRequestText(GameObject waterRequestInstance, NPCScriptableObject npcScriptableObject)
     {
         TextMeshProUGUI[] TextElements = waterRequestInstance.GetComponentsInChildren<TextMeshProUGUI>();
-        if (TextElements.Length == 5)
+        if (TextElements.Length >= 5)
         {
             TextElements[0].text = npcScriptableObject.WaterRequest;
             TextElements[1].text = npcScriptableObject.Name + " " + npcScriptableObject.Surname;

@@ -42,6 +42,8 @@ public class PlayerDialogueHandler : MonoBehaviour
 
     private void InitNewDialogue(string newDialogue)
     {
+        StopAllCoroutines();
+
         textComponent.text = string.Empty;
         dialogue = newDialogue;
     }

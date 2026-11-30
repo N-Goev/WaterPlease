@@ -71,7 +71,7 @@ public class Inspectable : MonoBehaviour, IPointerDownHandler
         gameObject.transform.rotation = Quaternion.LookRotation(lookDirection) * Quaternion.Euler(-90, 0, 0);
 
         ChangeState(InspectingState.Inspecting);
-        EventBus.Invoke(new ZoomingInEvent());
+        EventBus.Invoke(new ZoomingInEvent(gameObject));
     }
 
     public void PutDown()
@@ -80,6 +80,6 @@ public class Inspectable : MonoBehaviour, IPointerDownHandler
         transform.rotation = originalRotation;
 
         ChangeState(InspectingState.NotInspecting);
-        EventBus.Invoke(new ZoomingOutEvent());
+        EventBus.Invoke(new ZoomingOutEvent(gameObject));
     }
 }

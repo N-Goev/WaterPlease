@@ -1,5 +1,3 @@
-using UnityEngine;
-
 public class DocumentStampedEvent : IGameEvent
 {
     public StampResult stampResult {  get; }

@@ -2,9 +2,11 @@ using UnityEngine;
 using TMPro;
 using System.Collections;
 using UnityEngine.EventSystems;
+using System;
 
 public class DialogueHandler : MonoBehaviour, IPointerDownHandler
 {
+    [SerializeField] private GameObject moreDialogueIndicator;
     [SerializeField] private float letterDelay;
     private string[] dialogue;
 
@@ -25,6 +27,7 @@ public class DialogueHandler : MonoBehaviour, IPointerDownHandler
         EventBus.Add<ItemPickedUpEvent>(OnItemPickedUp);
         EventBus.Add<ItemDraggedEvent>(OnItemDragged);
         EventBus.Add<ItemDroppedEvent>(OnItemDropped);
+        EventBus.Add<PlayerSpeaksEvent>(OnPlayerSpeaks);
     }
 
     private void OnDisable()
@@ -36,7 +39,7 @@ public class DialogueHandler : MonoBehaviour, IPointerDownHandler
         EventBus.Remove<ZoomingOutEvent>(OnZoomedOut);
         EventBus.Remove<ItemPickedUpEvent>(OnItemPickedUp);
         EventBus.Remove<ItemDraggedEvent>(OnItemDragged);
-        EventBus.Remove<ItemDroppedEvent>(OnItemDropped);
+        EventBus.Remove<PlayerSpeaksEvent>(OnPlayerSpeaks);
     }
 
     private void Awake()
@@ -71,6 +74,8 @@ public class DialogueHandler : MonoBehaviour, IPointerDownHandler
 
     private IEnumerator TypeLine()
     {
+        UpdateMoreDialogueIndicator();
+
         foreach (char c in dialogue[dialogueIndex].ToCharArray())
         {
             textComponent.text += c;
@@ -88,7 +93,7 @@ public class DialogueHandler : MonoBehaviour, IPointerDownHandler
         }
         else
         {
-            //Hide();
+            //HideDialogueBox();
         }
     }
 
@@ -104,7 +109,7 @@ public class DialogueHandler : MonoBehaviour, IPointerDownHandler
         if (dialogue.Length <= 0 ) { return; }
 
         //Check if this is the first press
-        if (dialogueIndex == 0 && textComponent.text == string.Empty)
+        if (!HasDialogueStarted())
         {
             StartDialogue();
             return;
@@ -125,7 +130,7 @@ public class DialogueHandler : MonoBehaviour, IPointerDownHandler
 
     private void ShowDialogueBox()
     {
-        if (CanShowDialogue)
+        if (CanShowDialogue && HasDialogueStarted())
         {
             canvasGroup.alpha = 1f;
             canvasGroup.interactable = true;
@@ -139,6 +144,26 @@ public class DialogueHandler : MonoBehaviour, IPointerDownHandler
         canvasGroup.interactable = false;
         canvasGroup.blocksRaycasts = false;
     }
+
+    private void UpdateMoreDialogueIndicator()
+    {
+        if (dialogueIndex < dialogue.Length - 1)
+        {
+            moreDialogueIndicator.SetActive(true);
+        }
+        else
+        {
+            moreDialogueIndicator.SetActive(false);
+
+            EventBus.Invoke(new LastNPCDialogueEvent());
+        }
+    }
+
+    private bool HasDialogueStarted()
+    {
+        return dialogueIndex != 0 || textComponent.text != string.Empty;
+    }
+
 
     private void OnNPCClicked(NPCClickedEvent npcClickedEvent)
     {
@@ -180,4 +205,9 @@ public class DialogueHandler : MonoBehaviour, IPointerDownHandler
         canvasGroup.blocksRaycasts = true;
     }
 
+    private void OnPlayerSpeaks(PlayerSpeaksEvent playerSpeaksEvent)
+    {
+        StopAllCoroutines();
+        HideDialogueBox();
+    }
 }
