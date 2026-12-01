@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-[CreateAssetMenu(fileName = "NewsOutcome", menuName = "ScriptableObjects/NewsOutcomeScriptableObject")]
+[CreateAssetMenu(fileName = "new NewsOutcome", menuName = "ScriptableObjects/NewsOutcome")]
 public class NewsOutcomeScriptableObject : ScriptableObject
 {
     public Sprite CoverImage;

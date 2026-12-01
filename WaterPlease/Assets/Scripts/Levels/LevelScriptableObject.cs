@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-[CreateAssetMenu(fileName = "Level", menuName = "ScriptableObjects/LevelScriptableObject")]
+[CreateAssetMenu(fileName = "new Level", menuName = "ScriptableObjects/Level")]
 public class LevelScriptableObject : ScriptableObject
 {
     [Header("NPC data")]

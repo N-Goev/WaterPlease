@@ -82,6 +82,11 @@ public class DialogueHandler : MonoBehaviour, IPointerDownHandler
             textComponent.text += c;
             yield return new WaitForSeconds(letterDelay);
         }
+
+        if (IsLastLine())
+        {
+            EventBus.Invoke(new NPCDialogueFinishedEvent());
+        }
     }
 
     private void TypeNextLine()
@@ -126,6 +131,11 @@ public class DialogueHandler : MonoBehaviour, IPointerDownHandler
         {
             StopAllCoroutines();
             textComponent.text = dialogue[dialogueIndex];
+
+            if (IsLastLine())
+            {
+                EventBus.Invoke(new NPCDialogueFinishedEvent());
+            }
         }
     }
 
@@ -148,21 +158,24 @@ public class DialogueHandler : MonoBehaviour, IPointerDownHandler
 
     private void UpdateMoreDialogueIndicator()
     {
-        if (dialogueIndex < dialogue.Length - 1)
+        if (!IsLastLine())
         {
             moreDialogueIndicator.SetActive(true);
         }
         else
         {
             moreDialogueIndicator.SetActive(false);
-
-            EventBus.Invoke(new LastNPCDialogueEvent());
         }
     }
 
     private bool HasDialogueStarted()
     {
         return dialogueIndex != 0 || textComponent.text != string.Empty;
+    }
+
+    private bool IsLastLine()
+    {
+        return dialogueIndex == dialogue.Length - 1;
     }
 
 

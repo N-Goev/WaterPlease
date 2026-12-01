@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-[CreateAssetMenu(fileName = "NPC", menuName = "ScriptableObjects/NPCScriptableObject")]
+[CreateAssetMenu(fileName = "new NPC", menuName = "ScriptableObjects/NPC")]
 public class NPCScriptableObject : ScriptableObject
 {
     public enum SexOption { M, F, X}

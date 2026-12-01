@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ffd5766b6c5e2a4c902fb8028610e75, type: 3}
+  m_Name: Level1PlayerDialogue
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerDialogueScriptableObject
+  DialogueLines:
+  - 'I should start by talking to the person \r\n[<i>click on the character to talk with him</i>]'
+  - 'I should check the water request to find more information about the person. '
+  - 'I think that I have enough information to make my decision \r\n[<i>use one of the stamps on the water request</i>]'
+  - It is time to do some research for this request!
+  - Wow! That is a lot of water they use for just one construction.
+  - Let's see what we have here.
+  - Interesting, he lives in South Logehen. I should check the weather report for the region to see if he really needs it.
+  - Mhm, interesting, it already rained a lot in South Logehen.

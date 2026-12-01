@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ffd5766b6c5e2a4c902fb8028610e75, type: 3}
+  m_Name: Level2PlayerDialogue
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerDialogueScriptableObject
+  DialogueLines:
+  - 'Someone from the Beergsh company, curious why he is here. '
+  - 'I must say, being able to still party with beer seems interesting to me. '
+  - "What\u2019s next? "
+  - 'What a silly request, but a problem nonetheless '
+  - "The police! This must be serious. Let\u2019s see what he has to say "
+  - 'I must say those water cannons are excellent for keeping control over the demonstration. '

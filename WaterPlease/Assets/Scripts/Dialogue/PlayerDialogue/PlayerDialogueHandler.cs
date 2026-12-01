@@ -17,16 +17,12 @@ public class PlayerDialogueHandler : MonoBehaviour
     {
         EventBus.Add<PlayerSpeaksEvent>(OnPlayerSpeaks);
         EventBus.Add<PlayerStopSpeakingEvent>(OnPlayerStopSpeaking);
-        //EventBus.Add<ZoomingInEvent>(OnZoomedIn);
-        //EventBus.Add<ZoomingOutEvent>(OnZoomedOut);
     }
 
     private void OnDisable()
     {
         EventBus.Remove<PlayerSpeaksEvent>(OnPlayerSpeaks);
         EventBus.Remove<PlayerStopSpeakingEvent>(OnPlayerStopSpeaking);
-        //EventBus.Remove<ZoomingInEvent>(OnZoomedIn);
-        //EventBus.Remove<ZoomingOutEvent>(OnZoomedOut);
     }
 
     private void Awake()

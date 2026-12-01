@@ -49,19 +49,19 @@ MonoBehaviour:
     minTemperature: 19
     percent: 2
   NorthNedscheeWeeklyWeather:
-  - weatherType: 0
+  - weatherType: 2
     maxTemperature: 24
     minTemperature: 13
     percent: 5
-  - weatherType: 1
+  - weatherType: 2
     maxTemperature: 23
     minTemperature: 14
     percent: 16
-  - weatherType: 0
+  - weatherType: 2
     maxTemperature: 26
     minTemperature: 15
     percent: 3
-  - weatherType: 0
+  - weatherType: 1
     maxTemperature: 27
     minTemperature: 16
     percent: 2
