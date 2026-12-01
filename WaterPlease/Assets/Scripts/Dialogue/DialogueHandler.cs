@@ -39,6 +39,7 @@ public class DialogueHandler : MonoBehaviour, IPointerDownHandler
         EventBus.Remove<ZoomingOutEvent>(OnZoomedOut);
         EventBus.Remove<ItemPickedUpEvent>(OnItemPickedUp);
         EventBus.Remove<ItemDraggedEvent>(OnItemDragged);
+        EventBus.Remove<ItemDroppedEvent>(OnItemDropped);
         EventBus.Remove<PlayerSpeaksEvent>(OnPlayerSpeaks);
     }
 
