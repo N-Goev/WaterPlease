@@ -14,9 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NPCScriptableObject
   NPCSprite: {fileID: 21300000, guid: 5281e0c4146a08943b1417301ef5046c, type: 3}
   Dialogue:
-  - We have invented something new
-  - We really want to test it
-  - But our teacher said that we had to ask permission for the water
+  - We have invented something new.
+  - We really want to test it.
+  - But our teacher said that we had to ask permission for the water.
   Name: Lin
   Surname: te Beek
   Sex: 1
@@ -26,7 +26,8 @@ MonoBehaviour:
   DateOfExpiry: 2 JUL/JUL 2071
   WaterRequest: 100L
   ReasonsForWaterRequest:
-  - College experiment involving laboratory testing
+  - Is water available for a
+  - a college experiment?
   Residency: South Nedschee
   TopUsesOfWater:
   - key: Experiments

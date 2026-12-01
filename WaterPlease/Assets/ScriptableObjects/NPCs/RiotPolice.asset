@@ -14,9 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NPCScriptableObject
   NPCSprite: {fileID: 21300000, guid: 5281e0c4146a08943b1417301ef5046c, type: 3}
   Dialogue:
-  - Tonight there will be a demonstration
-  - It would be nice if we could use our water-spitting device
-  - Without it we might lose control
+  - Tonight there will be a demonstration.
+  - It would be nice if we could use our water cannon.
+  - Without it we might lose control.
   Name: Karin
   Surname: Snik
   Sex: 1
@@ -26,7 +26,9 @@ MonoBehaviour:
   DateOfExpiry: 22 SEP/SEP 2070
   WaterRequest: 10 000L
   ReasonsForWaterRequest:
-  - 'Demonstration using a water-spitting device  '
+  - 'Water is needed for the water '
+  - 'cannon that we want to use for '
+  - 'the demonstration tonight. '
   Residency: Center Nedschee
   TopUsesOfWater:
   - key: Drinking

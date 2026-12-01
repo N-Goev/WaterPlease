@@ -15,7 +15,7 @@ MonoBehaviour:
   NPCSprite: {fileID: 21300000, guid: 405921a898fbec9468e6d98eada5a64a, type: 3}
   Dialogue:
   - Water is used every step of the way.
-  - Highway constructions cannot continue without water.
+  - The highway construction cannot continue without water.
   - We aren't getting water to take more showers, I know women like us dirty.
   Name: Milo
   Surname: Juan
@@ -26,7 +26,9 @@ MonoBehaviour:
   DateOfExpiry: 28 NOV/NOV 2071
   WaterRequest: 300 000L
   ReasonsForWaterRequest:
-  - 'Mix concrete for road construction  '
+  - 'I request water to mix '
+  - 'concrete for road '
+  - 'construction. '
   Residency: Center Nedschee
   TopUsesOfWater:
   - key: Preperation Construction Road

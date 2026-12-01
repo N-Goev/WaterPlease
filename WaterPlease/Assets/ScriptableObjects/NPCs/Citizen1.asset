@@ -14,9 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NPCScriptableObject
   NPCSprite: {fileID: 21300000, guid: 5281e0c4146a08943b1417301ef5046c, type: 3}
   Dialogue:
-  - Yo man, apparently you hafta go here to get water nowadays.
-  - Just water man why you inspecting?
-  - Get off!
+  - Yo man, apparently, you have to go here to get water nowadays.
+  - I just need some water so I can shower again.
   Name: Aref
   Surname: Kok
   Sex: 0
@@ -26,7 +25,8 @@ MonoBehaviour:
   DateOfExpiry: 9 JUN/JUN 2056
   WaterRequest: 75L
   ReasonsForWaterRequest:
-  - Shower
+  - Could I have some water to
+  - shower?
   Residency: Center Nedschee
   TopUsesOfWater:
   - key: Shower
