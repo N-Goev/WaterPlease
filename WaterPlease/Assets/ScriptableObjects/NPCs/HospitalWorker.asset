@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NPCScriptableObject
   NPCSprite: {fileID: 21300000, guid: 5281e0c4146a08943b1417301ef5046c, type: 3}
   Dialogue:
-  - We usually bathe the patients twice a week
+  - We usually bathe the patients twice a week.
   - Do you have some spare water for us?
   Name: Luna
   Surname: den Kat
@@ -25,8 +25,9 @@ MonoBehaviour:
   DateOfExpiry: 4 DEC/DEC 2073
   WaterRequest: 1500L
   ReasonsForWaterRequest:
-  - Bathing patients
-  - Ensure hygiene in medical treatment
+  - Can we get some water?
+  - It is required to properly
+  - bathe patients.
   Residency: Center Logehem
   TopUsesOfWater:
   - key: Bathing

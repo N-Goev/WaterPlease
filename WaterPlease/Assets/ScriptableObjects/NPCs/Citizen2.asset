@@ -14,9 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NPCScriptableObject
   NPCSprite: {fileID: 21300000, guid: 5281e0c4146a08943b1417301ef5046c, type: 3}
   Dialogue:
-  - I am quite new to all this new rules
-  - Do I just hand in my request here
-  - I really love my garden, I would feel honored if you spare me some water
+  - I am quite new to all these new rules.
+  - Do I just hand in my request here?
+  - I really love my garden, I would feel honored if you give me some water.
   Name: Stephan
   Surname: de Staart
   Sex: 0
@@ -26,7 +26,9 @@ MonoBehaviour:
   DateOfExpiry: 17 DEC/DEC 2070
   WaterRequest: 200L
   ReasonsForWaterRequest:
-  - Keep lawn green and healthy
+  - 'I request some water to '
+  - 'keep my lawn green and '
+  - 'healthy. '
   Residency: North Nedschee
   TopUsesOfWater:
   - key: Garden

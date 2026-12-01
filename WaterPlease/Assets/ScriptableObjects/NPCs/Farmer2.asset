@@ -14,8 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NPCScriptableObject
   NPCSprite: {fileID: 21300000, guid: 5281e0c4146a08943b1417301ef5046c, type: 3}
   Dialogue:
-  - "My animals are dying if I don\u2019t give them any water"
-  - I need some water for them fast
+  - "My animals are going to die, if I don\u2019t give them any water."
+  - I need some water for them fast!
   Name: Nikola
   Surname: ter Meer
   Sex: 0
@@ -25,7 +25,9 @@ MonoBehaviour:
   DateOfExpiry: 24 NOV/NOV 2066
   WaterRequest: 300L
   ReasonsForWaterRequest:
-  - Ensure animals stay healthy
+  - I need water to ensure
+  - my animals stay healthy
+  - and well cared for.
   Residency: East Logehem
   TopUsesOfWater:
   - key: Crops

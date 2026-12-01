@@ -72,7 +72,7 @@ public class NPCHandler : MonoBehaviour, IPointerDownHandler
         while (fraction < 1)
         {
             fraction += Time.deltaTime * moveSpeed;
-
+            
             transform.position = Vector3.Lerp(startPos, finalPos, fraction);
 
             yield return null;

@@ -14,8 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NPCScriptableObject
   NPCSprite: {fileID: 21300000, guid: 5281e0c4146a08943b1417301ef5046c, type: 3}
   Dialogue:
-  - My swimming pool is empty, I really want to swim
-  - "Please I don\u2019t want to embarrass myself"
+  - My swimming pool is empty; I really want to swim.
+  - "Please I don\u2019t want to embarrass myself."
   Name: Jack
   Surname: van Helder
   Sex: 0
@@ -25,7 +25,8 @@ MonoBehaviour:
   DateOfExpiry: 12 MEI/MAY 2075
   WaterRequest: 20 000L
   ReasonsForWaterRequest:
-  - Fill my private backyard pool
+  - Please grant me water to
+  - fill my private backyard pool.
   Residency: East Logehem
   TopUsesOfWater:
   - key: Drinking

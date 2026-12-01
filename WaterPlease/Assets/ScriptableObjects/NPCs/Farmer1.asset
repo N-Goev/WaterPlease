@@ -14,8 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NPCScriptableObject
   NPCSprite: {fileID: 21300000, guid: 620f4ea7edd9dda459bcad7d319c48ac, type: 3}
   Dialogue:
-  - Aye man I need water for me crops
-  - It is never raining over here, I must give them water manually
+  - Aye man, I need water for me crops.
+  - It is never raining over here, I must give them water manually.
   Name: Willem
   Surname: van den Berg
   Sex: 0
@@ -25,8 +25,8 @@ MonoBehaviour:
   DateOfExpiry: 9 JUN/JUN 2069
   WaterRequest: 20 000L
   ReasonsForWaterRequest:
-  - Sustain crops
-  - Prevent crops from drying out
+  - I need water for my crops;
+  - they will die otherwise!
   Residency: South Logehen
   TopUsesOfWater:
   - key: Crops

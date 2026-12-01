@@ -26,7 +26,8 @@ MonoBehaviour:
   DateOfExpiry: 2 FEB/FEB 2072
   WaterRequest: 400 000L
   ReasonsForWaterRequest:
-  - Help fight house fire nearby
+  - I need water to help with
+  - the house fire nearby!
   Residency: Center Logehem
   TopUsesOfWater:
   - key: Fire Extinguishing
