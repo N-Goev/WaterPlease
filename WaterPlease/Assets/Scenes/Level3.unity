@@ -463,6 +463,14 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 633643400073994046, guid: c1108e4d7af5a924c8d2dcc6b4bf1df3, type: 3}
+      propertyPath: m_text
+      value: End Game
+      objectReference: {fileID: 0}
+    - target: {fileID: 633643400073994046, guid: c1108e4d7af5a924c8d2dcc6b4bf1df3, type: 3}
+      propertyPath: m_fontSize
+      value: 72
+      objectReference: {fileID: 0}
     - target: {fileID: 642416794219218163, guid: c1108e4d7af5a924c8d2dcc6b4bf1df3, type: 3}
       propertyPath: m_Name
       value: Canvas
