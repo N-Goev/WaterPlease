@@ -5,6 +5,7 @@ using UnityEngine;
 public class LevelTransition : MonoBehaviour
 {
     [SerializeField] float transitionTime;
+    [SerializeField] bool startOnLoad = true;
 
     private CanvasGroup canvasGroup;
 
@@ -24,6 +25,14 @@ public class LevelTransition : MonoBehaviour
     }
 
     private void OnSceneLoad(LoadLevelInfoEvent loadLevelInfoEvent)
+    {
+        if (startOnLoad)
+        {
+            BeginTransition();
+        }
+    }
+
+    public void BeginTransition()
     {
         StartCoroutine(BeginTransitionCoroutine());
     }
